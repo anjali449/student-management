@@ -1,1 +1,1 @@
-print("Welcome to the portal")
+print("Welcome Students to the Application!")
