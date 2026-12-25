@@ -1,1 +1,1 @@
-print("Welcome Admin to the Management System!")
+print("Welcome Students and Admin to the Management System!")
