@@ -1,1 +1,1 @@
-print("Welcome to the portal")
+print("Welcome Admin to the Management System!")
